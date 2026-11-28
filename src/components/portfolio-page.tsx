@@ -20,7 +20,7 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
     email: `mailto:${profile.email}`,
     url: pageUrl,
     sameAs: [profile.linkedin, profile.github, profile.htb, profile.tryhackme],
-    knowsAbout: ["Quality engineering", "Automation framework architecture", "API testing", "Playwright Java and TypeScript", "Appium Android and iOS", "API security", "Authorization testing", "Web application security", "Network and infrastructure penetration testing", "Active Directory security assessment", "Linux and Windows privilege escalation", "Pivoting and lateral movement", "Authorized application security assessment", "Security findings and remediation retesting", "CI/CD test delivery", "Geospatial quality automation"],
+    knowsAbout: ["Fullstack QA automation", "Quality engineering", "Automation framework architecture", "API testing", "Playwright Java and TypeScript", "Mobilewright Android and iOS", "Appium Android and iOS", "API security", "Authorization testing", "Web application security", "Network and infrastructure penetration testing", "Active Directory security assessment", "Linux and Windows privilege escalation", "Pivoting and lateral movement", "Authorized application security assessment", "Security findings and remediation retesting", "CI/CD test delivery", "Geospatial quality automation"],
   };
 
   return (
@@ -90,16 +90,19 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
         <section className="section theme-light" id="experience">
           <SectionHeading index="01" {...ui.sections.experience} />
           <div className="experience-list">
-            {experience.map((item, index) => (
-              <article className={`experience-item ${item.current ? "" : "is-compact"}`} key={`${item.company}-${item.period}`}>
+            {experience.map((item, index) => {
+              const hasDetails = "contributions" in item && item.contributions.length > 0;
+              return (
+              <article className={`experience-item ${hasDetails ? "" : "is-compact"}`} key={`${item.company}-${item.period}`}>
                 <div className="experience-rail"><span>{String(index + 1).padStart(2, "0")}</span><i className={item.current ? "is-current" : ""} aria-hidden="true" /></div>
                 <div className="experience-identity"><p>{item.period}</p><h3>{item.company}</h3><strong>{item.role}</strong></div>
                 <div className="experience-detail">
                   <p>{item.summary}</p>
-                  {item.current ? <><ul>{item.contributions.map((contribution) => <li key={contribution}>{contribution}</li>)}</ul><div className="tag-list">{item.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></> : null}
+                  {hasDetails ? <><ul>{item.contributions.map((contribution) => <li key={contribution}>{contribution}</li>)}</ul><div className="tag-list">{item.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></> : null}
                 </div>
               </article>
-            ))}
+              );
+            })}
           </div>
         </section>
 

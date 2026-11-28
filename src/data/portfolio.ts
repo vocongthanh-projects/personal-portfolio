@@ -1,6 +1,6 @@
 export const profile = {
   name: "Vo Cong Thanh",
-  role: "QA Automation Engineer & Penetration Tester",
+  role: "Fullstack QA Automation Engineer",
   email: "vocongthanh21022000@gmail.com",
   github: "https://github.com/vocongthanh247",
   githubLabel: "github.com/vocongthanh247",
@@ -15,7 +15,7 @@ export const profile = {
 
 export const proofPoints = [
   { value: "03", label: "Featured public repositories" },
-  { value: "03", label: "Automation surfaces: API, web, and mobile" },
+  { value: "04", label: "Core stacks: API, Web, Mobilewright & Appium" },
   { value: "01", label: "HTB penetration testing certification" },
 ] as const;
 
@@ -28,6 +28,7 @@ export const skills = [
   { name: "MongoDB", category: "NoSQL · Database Testing", group: "quality" },
   { name: "JDBC", category: "SQL Database Access", group: "quality" },
   { name: "Playwright", category: "Java · TypeScript", group: "quality" },
+  { name: "Mobilewright", category: "TypeScript · Android · iOS", group: "quality" },
   { name: "Appium", category: "Android · iOS", group: "quality" },
   { name: "REST Assured", category: "API · Contract Testing", group: "quality" },
   { name: "Selenium", category: "Web Automation", group: "quality" },
@@ -45,21 +46,35 @@ export const skills = [
 
 export const experience = [
   {
-    company: "GTEL OTS",
-    period: "July 2024 — Present",
-    role: "QA Automation Engineer · Penetration Testing",
-    summary: "Quality engineering and application security for enterprise and public-sector systems across API, web, Android, and iOS.",
+    company: "FPT Telecom - FLI",
+    period: "October 2026 — Present",
+    role: "Fullstack QA Automation Engineer",
+    summary: "Fullstack test automation, API/mock server integration, and quality engineering across gateway, AI chatbot, web, and mobile platforms.",
     contributions: [
-      "Designed reusable Java API, Playwright Java/TypeScript, and Appium Android/iOS foundations, with product suites kept in consumer repositories.",
-      "Built API quality coverage for contracts, role and permission matrices, cross-feature authorization, and negative access scenarios; verified persistence and data consistency with SQL/JDBC and MongoDB across entity lifecycles and cleanup.",
+      "Engineered API automation and mock server integrations for the G-Connect service gateway (OAuth2, credentials, peer routing, inbound/outbound flows, RBAC matrices, audit logs, and MongoDB verification) alongside Playwright TypeScript UI suites with role-based session caching.",
+      "Built automated API and RAG quality evaluation suites for the AI Chatbot platform covering SSO/RBAC, SSE streaming, source citations, knowledge-base approval workflows, multi-turn context retention, and out-of-scope safety checks.",
+      "Architected a multi-portal API automation suite spanning 6 business domains and cross-portal E2E workflows with isolated test-data registries and automated cleanup.",
+      "Built Mobilewright (Playwright Mobile + TypeScript) and Appium/Cucumber BDD suites for Android/iOS real devices with safe screen power management and redacted view-tree evidence.",
+      "Standardized engineering guardrails and downstream multi-project CI/CD pipelines (GitLab Package Registry, ESLint AST rules, fail-fast config, Conventional Commits hooks, and unified Telegram notifications)."
+    ],
+    tags: ["G-Connect API & Mock Servers", "AI Chatbot & RAG QA", "Multi-Portal & Mobilewright", "CI/CD Guardrails"],
+    current: true,
+  },
+  {
+    company: "GTEL OTS",
+    period: "July 2024 — September 2026",
+    role: "Fullstack QA Automation Engineer",
+    summary: "Quality engineering and authorized application security for enterprise and public-sector systems across API, web, Android, and iOS.",
+    contributions: [
+      "Designed reusable Java API, Playwright Java/TypeScript, and Appium Android/iOS foundations with product suites isolated in consumer repositories.",
+      "Built API coverage for JSON Schema contracts, RBAC permission matrices, and negative authorization scenarios; verified persistence across SQL/JDBC and MongoDB lifecycles.",
       "Performed authorized web, API, and mobile security assessments; documented reproducible findings and verified remediation.",
-      "Load-tested three high-volume backend workflows: heartbeat traffic representing 1,000,000 devices, 10,000 concurrent logins, and 50,000 vehicle-plate searches.",
-      "Separated lightweight source-pipeline validation from API, browser, and device suites run on dedicated infrastructure; improved parallel execution, reporting, and failure evidence.",
-      "Evaluated an internal regulatory-information chatbot's RAG responses for factual accuracy, source citations, multi-turn context retention, and safe handling of out-of-scope or sensitive requests; documented response-quality gaps for follow-up.",
+      "Load-tested three high-volume backend workflows: 1,000,000-device heartbeat traffic, 10,000 concurrent logins, and 50,000 vehicle-plate searches.",
+      "Separated lightweight source-pipeline validation from distributed API, browser, and device execution on dedicated infrastructure.",
       "Automated geospatial workflows covering GPS, routes, map rendering, and large datasets for public-sector and enterprise HR systems."
     ],
-    tags: ["Shared Automation Frameworks", "Enterprise Quality Engineering", "Application Security", "CI/CD & Test Evidence"],
-    current: true,
+    tags: ["Shared Frameworks", "API & DB Quality", "Application Security", "Load & Geospatial QA"],
+    current: false,
   },
   {
     company: "Nexon",
@@ -82,8 +97,8 @@ export const projects = [
   {
     title: "Playwright Framework",
     category: "Quality Engineering",
-    description: "Independent Java and TypeScript Playwright stacks for reusable browser automation, logical locators, browser matrices, isolated contexts, and redacted failure evidence.",
-    tags: ["Java", "TypeScript", "Playwright", "TestNG / Cucumber", "Browser Matrix"],
+    description: "Independent Java Web, TypeScript Web, and Mobilewright TypeScript stacks for reusable browser and mobile automation, logical locators, isolated contexts, and redacted failure evidence.",
+    tags: ["Java", "TypeScript", "Playwright", "Mobilewright", "Android / iOS"],
     tone: "quality",
     href: "https://github.com/vocongthanh-projects/playwright-framework",
   },
@@ -204,11 +219,11 @@ export const ui = {
   heroTitleBefore: "Quality engineering,",
   heroTitleBridge: "tested with an ",
   heroTitleAccent: "offensive mindset.",
-  heroSummary: "I build reusable API, web, and mobile test frameworks and assess security controls across enterprise systems.",
+  heroSummary: "I build fullstack API, web, and mobile test frameworks (Playwright, Mobilewright, Appium) and verify security controls across enterprise and AI systems.",
   selectedWorkCta: "View public projects",
   focusLabel: "Engineering focus",
-  qualityFocus: "Quality Engineering",
-  qualityFocusDetail: "Shared Frameworks · Automation · Load Testing",
+  qualityFocus: "Fullstack Quality Engineering",
+  qualityFocusDetail: "API · Web · Mobilewright & Appium · Load Testing",
   sharedContext: "shared context",
   securityFocus: "Offensive Security",
   securityFocusDetail: "Authorized Assessments · Access Control · Reporting",
@@ -239,6 +254,6 @@ export const ui = {
   contactTitle: "Building quality—or testing its limits?",
   contactDescription: "I am always interested in practical engineering conversations around automation architecture, application security, and the space where they meet.",
   conversationCta: "Email me",
-  footerFocus: "QA Automation · Penetration Testing",
+  footerFocus: "Fullstack QA Automation",
   backToTop: "Back to top ↑",
 } as const;

@@ -1,6 +1,6 @@
 export const profile = {
   name: "Võ Công Thành",
-  role: "Kỹ sư QA Automation & Chuyên viên kiểm thử xâm nhập",
+  role: "Kỹ sư Fullstack QA Automation",
   email: "vocongthanh21022000@gmail.com",
   github: "https://github.com/vocongthanh247",
   githubLabel: "github.com/vocongthanh247",
@@ -15,7 +15,7 @@ export const profile = {
 
 export const proofPoints = [
   { value: "03", label: "Repository công khai tiêu biểu" },
-  { value: "03", label: "Nền tảng automation: API, web và mobile" },
+  { value: "04", label: "Stack cốt lõi: API, Web, Mobilewright & Appium" },
   { value: "01", label: "Chứng chỉ kiểm thử xâm nhập HTB" },
 ] as const;
 
@@ -28,6 +28,7 @@ export const skills = [
   { name: "MongoDB", category: "NoSQL · Kiểm thử cơ sở dữ liệu", group: "quality" },
   { name: "JDBC", category: "Truy cập cơ sở dữ liệu SQL", group: "quality" },
   { name: "Playwright", category: "Java · TypeScript", group: "quality" },
+  { name: "Mobilewright", category: "TypeScript · Android · iOS", group: "quality" },
   { name: "Appium", category: "Android · iOS", group: "quality" },
   { name: "REST Assured", category: "API · Kiểm thử contract", group: "quality" },
   { name: "Selenium", category: "Tự động hóa Web", group: "quality" },
@@ -45,21 +46,35 @@ export const skills = [
 
 export const experience = [
   {
-    company: "GTEL OTS",
-    period: "Tháng 7/2024 — Hiện tại",
-    role: "Kỹ sư QA Automation · Kiểm thử xâm nhập",
-    summary: "Đảm bảo chất lượng và an toàn ứng dụng cho các hệ thống doanh nghiệp, khu vực công trên API, web, Android và iOS.",
+    company: "FPT Telecom - FLI",
+    period: "Tháng 10/2026 — Hiện tại",
+    role: "Kỹ sư Fullstack QA Automation",
+    summary: "Tự động hóa kiểm thử fullstack, xây dựng API/mock server tích hợp và quản trị chất lượng trên nền tảng gateway, AI chatbot, web và mobile.",
     contributions: [
-      "Thiết kế nền tảng Java API, Playwright Java/TypeScript và Appium Android/iOS có thể tái sử dụng; giữ bộ kiểm thử sản phẩm trong repository consumer.",
-      "Xây dựng kiểm thử API cho contract, ma trận role/permission, phân quyền chéo và truy cập bị từ chối; đối chiếu persistence, tính nhất quán dữ liệu bằng SQL/JDBC và MongoDB qua vòng đời bản ghi và cleanup.",
-      "Thực hiện đánh giá bảo mật web, API và mobile được ủy quyền; ghi nhận phát hiện có thể tái hiện và kiểm chứng khắc phục.",
-      "Kiểm thử tải ba luồng backend khối lượng lớn: heartbeat mô phỏng 1.000.000 thiết bị, 10.000 lượt đăng nhập đồng thời và 50.000 yêu cầu tìm kiếm biển số xe.",
-      "Tách pipeline source nhẹ khỏi suite API, browser, device chạy trên hạ tầng riêng; cải thiện chạy song song, báo cáo và bằng chứng lỗi.",
-      "Đánh giá phản hồi RAG của chatbot thông tin pháp quy nội bộ về độ chính xác, trích dẫn nguồn, khả năng giữ ngữ cảnh nhiều lượt và xử lý an toàn yêu cầu ngoài phạm vi hoặc nhạy cảm; ghi nhận các vấn đề về chất lượng phản hồi để theo dõi.",
-      "Tự động hóa các quy trình địa không gian gồm GPS, tuyến đường, hiển thị bản đồ và dữ liệu lớn cho hệ thống khu vực công, HR doanh nghiệp."
+      "Xây dựng hệ thống kiểm thử API và mock server tích hợp cho cổng kết nối G-Connect (OAuth2, credential, peer/route, luồng inbound/outbound, ma trận RBAC, audit log và đối chiếu MongoDB) kết hợp bộ Playwright TypeScript UI lưu phiên theo vai trò.",
+      "Phát triển bộ kiểm thử API và đánh giá chất lượng RAG tự động cho nền tảng AI Chatbot: xác thực SSO/RBAC, luồng SSE streaming, trích dẫn nguồn, quy trình duyệt kho tri thức, giữ ngữ cảnh đa lượt và xử lý an toàn câu hỏi ngoài phạm vi.",
+      "Tổ chức kiến trúc kiểm thử API đa phân hệ bao phủ 6 portal nghiệp vụ và các hành trình tích hợp liên thông, kèm cơ chế đăng ký dữ liệu test và dọn dẹp tự động.",
+      "Xây dựng bộ kiểm thử mobile bằng Mobilewright (Playwright Mobile + TypeScript) và Appium/Cucumber BDD trên thiết bị thật Android/iOS với cơ chế quản lý màn hình an toàn và redacted view-tree.",
+      "Chuẩn hoá hàng rào kỹ thuật và pipeline CI/CD đa dự án (GitLab Package Registry, ESLint AST, cấu hình fail-fast, Git hooks Conventional Commits và thông báo Telegram đồng nhất)."
     ],
-    tags: ["Framework automation dùng chung", "Đảm bảo chất lượng hệ thống", "Bảo mật ứng dụng", "CI/CD & bằng chứng kiểm thử"],
+    tags: ["G-Connect API & Mock Server", "AI Chatbot & RAG QA", "Đa phân hệ & Mobilewright", "CI/CD & Guardrails"],
     current: true,
+  },
+  {
+    company: "GTEL OTS",
+    period: "Tháng 7/2024 — Tháng 9/2026",
+    role: "Kỹ sư Fullstack QA Automation",
+    summary: "Đảm bảo chất lượng và đánh giá bảo mật được ủy quyền cho các hệ thống doanh nghiệp, khu vực công trên API, web, Android và iOS.",
+    contributions: [
+      "Thiết kế nền tảng Java API, Playwright Java/TypeScript và Appium Android/iOS tái sử dụng, tách biệt hoàn toàn suite sản phẩm sang repository consumer.",
+      "Xây dựng kiểm thử API cho JSON Schema contract, ma trận phân quyền RBAC và truy cập bị từ chối; đối chiếu tính nhất quán dữ liệu trên SQL/JDBC và MongoDB.",
+      "Thực hiện đánh giá bảo mật web, API và mobile được ủy quyền; ghi nhận phát hiện có thể tái hiện và kiểm chứng khắc phục.",
+      "Kiểm thử tải ba luồng backend khối lượng lớn: heartbeat mô phỏng 1.000.000 thiết bị, 10.000 đăng nhập đồng thời và 50.000 lượt tìm kiếm biển số xe.",
+      "Tách pipeline kiểm tra source nhẹ khỏi thực thi phân tán API, browser và thiết bị trên hạ tầng riêng.",
+      "Tự động hóa quy trình địa không gian gồm GPS, tuyến đường, hiển thị bản đồ và dữ liệu lớn cho hệ thống khu vực công, HR doanh nghiệp."
+    ],
+    tags: ["Framework dùng chung", "Chất lượng API & DB", "Bảo mật ứng dụng", "Load & Địa không gian"],
+    current: false,
   },
   {
     company: "Nexon",
@@ -82,8 +97,8 @@ export const projects = [
   {
     title: "Playwright Framework",
     category: "Quality Engineering",
-    description: "Hai stack Playwright Java và TypeScript độc lập, hỗ trợ browser automation tái sử dụng, logical locator, browser matrix, context độc lập và bằng chứng lỗi đã redacted.",
-    tags: ["Java", "TypeScript", "Playwright", "TestNG / Cucumber", "Browser Matrix"],
+    description: "Ba stack độc lập gồm Playwright Java Web, TypeScript Web và Mobilewright TypeScript cho browser và mobile automation tái sử dụng, logical locator, context độc lập và bằng chứng lỗi đã redacted.",
+    tags: ["Java", "TypeScript", "Playwright", "Mobilewright", "Android / iOS"],
     tone: "quality",
     href: "https://github.com/vocongthanh-projects/playwright-framework",
   },
@@ -204,11 +219,11 @@ export const ui = {
   heroTitleBefore: "Kỹ thuật chất lượng,",
   heroTitleBridge: "được kiểm chứng bằng ",
   heroTitleAccent: "tư duy tấn công.",
-  heroSummary: "Tôi xây dựng các framework kiểm thử dùng chung cho API, web và mobile, đồng thời đánh giá kiểm soát bảo mật trên hệ thống doanh nghiệp.",
+  heroSummary: "Tôi xây dựng các framework kiểm thử fullstack cho API, web và mobile (Playwright, Mobilewright, Appium), đồng thời kiểm chứng bảo mật trên hệ thống doanh nghiệp và AI.",
   selectedWorkCta: "Xem dự án công khai",
   focusLabel: "Trọng tâm kỹ thuật",
-  qualityFocus: "Quality Engineering",
-  qualityFocusDetail: "Framework dùng chung · Tự động hóa · Kiểm thử tải",
+  qualityFocus: "Fullstack Quality Engineering",
+  qualityFocusDetail: "API · Web · Mobilewright & Appium · Kiểm thử tải",
   sharedContext: "chung một ngữ cảnh",
   securityFocus: "Offensive Security",
   securityFocusDetail: "Đánh giá được ủy quyền · Kiểm soát truy cập · Báo cáo",
@@ -239,6 +254,6 @@ export const ui = {
   contactTitle: "Xây dựng chất lượng — hay kiểm tra giới hạn của nó?",
   contactDescription: "Tôi luôn quan tâm đến những trao đổi kỹ thuật thực tế về kiến trúc automation, bảo mật ứng dụng và điểm giao nhau giữa hai lĩnh vực này.",
   conversationCta: "Gửi email cho tôi",
-  footerFocus: "QA Automation · Penetration Testing",
+  footerFocus: "Fullstack QA Automation",
   backToTop: "Về đầu trang ↑",
 } as const;
