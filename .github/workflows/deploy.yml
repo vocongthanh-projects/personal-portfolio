@@ -60,6 +60,8 @@ jobs:
           REPOSITORY: ${{ github.repository }}
           BRANCH: ${{ github.ref_name }}
           COMMIT_SHA: ${{ github.sha }}
+          COMMIT_TITLE: ${{ github.event.head_commit.message }}
+          GITHUB_ACTOR: ${{ github.actor }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [[ -z "$TELEGRAM_BOT_TOKEN" || -z "$TELEGRAM_CHAT_ID" || -z "$TELEGRAM_THREAD_ID" ]]; then
@@ -68,6 +70,7 @@ jobs:
           fi
 
           python3 - <<'PY'
+          import html
           import json
           import os
           from urllib.error import HTTPError, URLError
@@ -75,20 +78,41 @@ jobs:
 
           build = os.environ["BUILD_RESULT"]
           deploy = os.environ["DEPLOY_RESULT"]
-          success = build == "success" and deploy == "success"
-          state = "✅ Deployment succeeded" if success else "❌ Deployment failed"
+          if build == "success" and deploy == "success":
+              icon, label = "✅", "DEPLOY PASSED"
+          elif build == "cancelled" or deploy == "cancelled":
+              icon, label = "⚠️", "DEPLOY CANCELLED"
+          else:
+              icon, label = "❌", "DEPLOY FAILED"
+
+          project = os.environ["REPOSITORY"].rsplit("/", 1)[-1]
+          branch = os.environ["BRANCH"]
+          commit_sha = os.environ["COMMIT_SHA"][:7]
+          raw_title = os.environ.get("COMMIT_TITLE", "").strip()
+          commit_title = raw_title.splitlines()[0][:72] if raw_title else ""
+          author = os.environ.get("GITHUB_ACTOR", "unknown")
+          run_url = os.environ["RUN_URL"]
+
+          commit_line = f"<code>{html.escape(commit_sha)}</code>"
+          if commit_title:
+              commit_line += f" — {html.escape(commit_title)}"
+
+          link_line = f'<a href="{html.escape(run_url, quote=True)}">View pipeline</a>'
+          if icon == "✅":
+              link_line += ' · <a href="https://vocongthanh.com">Live site</a>'
+
           text = "\n".join([
-              f"{state}",
-              f"Repository: {os.environ['REPOSITORY']}",
-              f"Branch: {os.environ['BRANCH']}",
-              f"Build: {build} · Deploy: {deploy}",
-              f"Commit: {os.environ['COMMIT_SHA'][:7]}",
-              os.environ["RUN_URL"],
+              f"{icon} <b>{label}</b> · <code>{html.escape(project)}</code> (GitHub)",
+              f"<b>Branch:</b> <code>{html.escape(branch)}</code>",
+              f"<b>Commit:</b> {commit_line}",
+              f"<b>Author:</b> <code>{html.escape(author)}</code>",
+              f"<b>Link:</b> {link_line}",
           ])
           payload = json.dumps({
               "chat_id": os.environ["TELEGRAM_CHAT_ID"],
               "message_thread_id": os.environ["TELEGRAM_THREAD_ID"],
               "text": text,
+              "parse_mode": "HTML",
               "disable_web_page_preview": True,
           }).encode()
           request = Request(
