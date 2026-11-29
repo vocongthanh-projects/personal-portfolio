@@ -1,6 +1,6 @@
 export const profile = {
   name: "Võ Công Thành",
-  role: "Kỹ sư Fullstack QA Automation",
+  role: "Kỹ sư Full-Stack QA",
   email: "vocongthanh21022000@gmail.com",
   github: "https://github.com/vocongthanh247",
   githubLabel: "github.com/vocongthanh247",
@@ -48,7 +48,7 @@ export const experience = [
   {
     company: "FPT Telecom - FLI",
     period: "Tháng 10/2026 — Hiện tại",
-    role: "Kỹ sư Fullstack QA Automation",
+    role: "Kỹ sư Full-Stack QA",
     summary: "Tự động hóa kiểm thử fullstack, xây dựng API/mock server tích hợp và quản trị chất lượng trên nền tảng gateway, AI chatbot, web và mobile.",
     contributions: [
       "Xây dựng hệ thống kiểm thử API và mock server tích hợp cho cổng kết nối G-Connect (OAuth2, credential, peer/route, luồng inbound/outbound, ma trận RBAC, audit log và đối chiếu MongoDB) kết hợp bộ Playwright TypeScript UI lưu phiên theo vai trò.",
@@ -63,7 +63,7 @@ export const experience = [
   {
     company: "GTEL OTS",
     period: "Tháng 7/2024 — Tháng 9/2026",
-    role: "Kỹ sư Fullstack QA Automation",
+    role: "Kỹ sư Full-Stack QA",
     summary: "Đảm bảo chất lượng và đánh giá bảo mật được ủy quyền cho các hệ thống doanh nghiệp, khu vực công trên API, web, Android và iOS.",
     contributions: [
       "Thiết kế nền tảng Java API, Playwright Java/TypeScript và Appium Android/iOS tái sử dụng, tách biệt hoàn toàn suite sản phẩm sang repository consumer.",
@@ -222,7 +222,7 @@ export const ui = {
   heroSummary: "Tôi xây dựng các framework kiểm thử fullstack cho API, web và mobile (Playwright, Mobilewright, Appium), đồng thời kiểm chứng bảo mật trên hệ thống doanh nghiệp và AI.",
   selectedWorkCta: "Xem dự án công khai",
   focusLabel: "Trọng tâm kỹ thuật",
-  qualityFocus: "Fullstack Quality Engineering",
+  qualityFocus: "Full-Stack Quality Engineering",
   qualityFocusDetail: "API · Web · Mobilewright & Appium · Kiểm thử tải",
   sharedContext: "chung một ngữ cảnh",
   securityFocus: "Offensive Security",
@@ -254,6 +254,6 @@ export const ui = {
   contactTitle: "Xây dựng chất lượng — hay kiểm tra giới hạn của nó?",
   contactDescription: "Tôi luôn quan tâm đến những trao đổi kỹ thuật thực tế về kiến trúc automation, bảo mật ứng dụng và điểm giao nhau giữa hai lĩnh vực này.",
   conversationCta: "Gửi email cho tôi",
-  footerFocus: "Fullstack QA Automation",
+  footerFocus: "Full-Stack QA",
   backToTop: "Về đầu trang ↑",
 } as const;

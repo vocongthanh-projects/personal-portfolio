@@ -6,8 +6,8 @@ const image = { url: "/og.svg", width: 1200, height: 630 };
 export function createSiteMetadata(locale: "en" | "vi"): Metadata {
   const isVietnamese = locale === "vi";
   const title = isVietnamese
-    ? "Võ Công Thành — Kỹ sư Fullstack QA Automation"
-    : "Vo Cong Thanh — Fullstack QA Automation Engineer";
+    ? "Võ Công Thành — Kỹ sư Full-Stack QA"
+    : "Vo Cong Thanh — Full-Stack QA Engineer";
   const description = isVietnamese
     ? "Portfolio của Võ Công Thành về kiến trúc automation framework (API, Web, Mobilewright, Appium) và đảm bảo chất lượng toàn diện."
     : "Portfolio of Vo Cong Thanh: fullstack automation framework architecture (API, Web, Mobilewright, Appium) and application security.";
@@ -20,7 +20,7 @@ export function createSiteMetadata(locale: "en" | "vi"): Metadata {
     applicationName: locale === "vi" ? "Portfolio Võ Công Thành" : "Vo Cong Thanh Portfolio",
     authors: [{ name: locale === "vi" ? "Võ Công Thành" : "Vo Cong Thanh" }],
     creator: locale === "vi" ? "Võ Công Thành" : "Vo Cong Thanh",
-    keywords: ["Fullstack QA Automation Engineer", "Quality Engineer", "Application Security", "API Security", "Playwright Java", "Playwright TypeScript", "Mobilewright", "Appium Android iOS", "API Testing", "RBAC Testing", "Web Security", "Mobile Security", "CI/CD"],
+    keywords: ["Full-Stack QA Engineer", "Quality Engineer", "Application Security", "API Security", "Playwright Java", "Playwright TypeScript", "Mobilewright", "Appium Android iOS", "API Testing", "RBAC Testing", "Web Security", "Mobile Security", "CI/CD"],
     alternates: {
       canonical,
       languages: { en: "/", vi: "/vi/", "x-default": "/" },

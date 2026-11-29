@@ -1,6 +1,6 @@
 export const profile = {
   name: "Vo Cong Thanh",
-  role: "Fullstack QA Automation Engineer",
+  role: "Full-Stack QA Engineer",
   email: "vocongthanh21022000@gmail.com",
   github: "https://github.com/vocongthanh247",
   githubLabel: "github.com/vocongthanh247",
@@ -48,7 +48,7 @@ export const experience = [
   {
     company: "FPT Telecom - FLI",
     period: "October 2026 — Present",
-    role: "Fullstack QA Automation Engineer",
+    role: "Full-Stack QA Engineer",
     summary: "Fullstack test automation, API/mock server integration, and quality engineering across gateway, AI chatbot, web, and mobile platforms.",
     contributions: [
       "Engineered API automation and mock server integrations for the G-Connect service gateway (OAuth2, credentials, peer routing, inbound/outbound flows, RBAC matrices, audit logs, and MongoDB verification) alongside Playwright TypeScript UI suites with role-based session caching.",
@@ -63,7 +63,7 @@ export const experience = [
   {
     company: "GTEL OTS",
     period: "July 2024 — September 2026",
-    role: "Fullstack QA Automation Engineer",
+    role: "Full-Stack QA Engineer",
     summary: "Quality engineering and authorized application security for enterprise and public-sector systems across API, web, Android, and iOS.",
     contributions: [
       "Designed reusable Java API, Playwright Java/TypeScript, and Appium Android/iOS foundations with product suites isolated in consumer repositories.",
@@ -222,7 +222,7 @@ export const ui = {
   heroSummary: "I build fullstack API, web, and mobile test frameworks (Playwright, Mobilewright, Appium) and verify security controls across enterprise and AI systems.",
   selectedWorkCta: "View public projects",
   focusLabel: "Engineering focus",
-  qualityFocus: "Fullstack Quality Engineering",
+  qualityFocus: "Full-Stack Quality Engineering",
   qualityFocusDetail: "API · Web · Mobilewright & Appium · Load Testing",
   sharedContext: "shared context",
   securityFocus: "Offensive Security",
@@ -254,6 +254,6 @@ export const ui = {
   contactTitle: "Building quality—or testing its limits?",
   contactDescription: "I am always interested in practical engineering conversations around automation architecture, application security, and the space where they meet.",
   conversationCta: "Email me",
-  footerFocus: "Fullstack QA Automation",
+  footerFocus: "Full-Stack QA",
   backToTop: "Back to top ↑",
 } as const;
