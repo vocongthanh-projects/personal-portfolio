@@ -6,3 +6,21 @@
 *.tsbuildinfo
 .DS_Store
 npm-debug.log*
+
+# anti-scratch-and-secret-guard
+**/tmp/
+**/temp/
+**/scratch/
+**/.scratch/
+**/debug/
+**/dumps/
+**/adhoc/
+**/playground/
+**/*.har
+**/*.token
+**/*.secret
+**/*.dump.*
+**/debug_*
+**/scratch_*
+**/tmp_*
+**/oneoff_*

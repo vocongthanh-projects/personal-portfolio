@@ -40,8 +40,10 @@ export const skills = [
   { name: "OWASP ZAP", category: "Web/API DAST", group: "security" },
   { name: "Nessus", category: "Vulnerability Assessment", group: "security" },
   { name: "OpenVAS", category: "Open-source Vulnerability Scanning", group: "security" },
+  { name: "Gitleaks", category: "Secret Scanning · CI Gate", group: "security" },
   { name: "GitLab CI/CD", category: "Pipeline Automation", group: "delivery" },
   { name: "GitHub Actions", category: "Workflow Automation", group: "delivery" },
+  { name: "MCP", category: "AI-Driven QA & Triage Ops", group: "delivery" },
 ] as const;
 
 export const experience = [
@@ -49,15 +51,16 @@ export const experience = [
     company: "FPT Telecom - FLI",
     period: "October 2026 — Present",
     role: "Full-Stack QA Engineer",
-    summary: "Fullstack test automation, API/mock server integration, and quality engineering across gateway, AI chatbot, web, and mobile platforms.",
+    summary: "Fullstack test automation, AI-assisted QA platform engineering, DevSecOps secret-scanning guardrails, and cross-system quality verification across gateway, AI chatbot, web, and mobile platforms.",
     contributions: [
-      "Engineered API automation and mock server integrations for the G-Connect service gateway (OAuth2, credentials, peer routing, inbound/outbound flows, RBAC matrices, audit logs, and MongoDB verification) alongside Playwright TypeScript UI suites with role-based session caching.",
-      "Built automated API and RAG quality evaluation suites for the AI Chatbot platform covering SSO/RBAC, SSE streaming, source citations, knowledge-base approval workflows, multi-turn context retention, and out-of-scope safety checks.",
-      "Architected a multi-portal API automation suite spanning 6 business domains and cross-portal E2E workflows with isolated test-data registries and automated cleanup.",
-      "Built Mobilewright (Playwright Mobile + TypeScript) and Appium/Cucumber BDD suites for Android/iOS real devices with safe screen power management and redacted view-tree evidence.",
-      "Standardized engineering guardrails and downstream multi-project CI/CD pipelines (GitLab Package Registry, ESLint AST rules, fail-fast config, Conventional Commits hooks, and unified Telegram notifications)."
+      "Engineered API automation, mock server integrations, and Playwright TypeScript UI suites for the G-Connect service gateway (OAuth2, credentials, peer routing, inbound/outbound flows, RBAC matrices, audit logs, MongoDB verification, and 1-to-1 cross-screen relational mapping).",
+      "Built unified API, Web UI, and multi-domain RAG evaluation suites for the AI Chatbot platform covering SSO/RBAC scopes, SSE streaming, source citations, knowledge-base approval toggles, multi-turn context retention, and out-of-scope safety checks.",
+      "Architected a multi-portal API and hybrid cross-system workflow suite spanning 7 portals with bounded eventual-consistency polling, structured business-step traces, and deterministic LIFO resource cleanup.",
+      "Built a Model Context Protocol (MCP) server and persistent Bug Triage Hub bridging Plane work items with JUnit and Playwright reports, redacted failure clustering, logged-bug memory, and 6-dimension AI test generation skills.",
+      "Implemented a 2-layer DevSecOps secret-protection architecture: optional local pre-commit checks paired with a mandatory, version-inherited Gitleaks MR diff-scanning CI gate (--redact, .gitleaks.toml baseline) and static AST/source-hygiene guards.",
+      "Automated semantic-versioned GitLab NPM & Maven Package Registry publishing on annotated Git tags, path-scoped dynamic child pipelines running only modified portal/module folders, and unified Telegram CI/CD notifications."
     ],
-    tags: ["G-Connect API & Mock Servers", "AI Chatbot & RAG QA", "Multi-Portal & Mobilewright", "CI/CD Guardrails"],
+    tags: ["G-Connect & RAG QA", "MCP & Bug Triage Hub", "Gitleaks Security Gate", "Dynamic Monorepo CI/CD"],
     current: true,
   },
   {
@@ -89,24 +92,24 @@ export const projects = [
   {
     title: "API Framework",
     category: "Quality Engineering",
-    description: "A Java API testing foundation with interchangeable HTTP transports, authentication and retry policies, JSON Schema contracts, database verification modules, and redacted trace evidence.",
-    tags: ["Java 17", "REST Assured / JDK HTTP", "TestNG", "JSON Schema", "SQL / MongoDB"],
+    description: "A Java 17 API testing foundation with interchangeable HTTP transports, structured step traces (Allure), bounded polling, JSON Schema contracts, SQL/MongoDB verification, and a reusable Gitleaks CI security gate.",
+    tags: ["Java 17", "REST Assured / JDK HTTP", "TestNG · Allure", "JSON Schema", "SQL / MongoDB"],
     tone: "quality",
     href: "https://github.com/vocongthanh-projects/api-framework",
   },
   {
     title: "Playwright Framework",
     category: "Quality Engineering",
-    description: "Independent Java Web, TypeScript Web, and Mobilewright TypeScript stacks for reusable browser and mobile automation, logical locators, isolated contexts, and redacted failure evidence.",
-    tags: ["Java", "TypeScript", "Playwright", "Mobilewright", "Android / iOS"],
+    description: "Independent Java Web, TypeScript Web, and Mobilewright TypeScript packages featuring narrative step wrappers, API seeding helpers, static consumer standards guards, and versioned CI secret-scanning templates.",
+    tags: ["Java · TypeScript", "Playwright", "Mobilewright", "Android / iOS", "Standards Guard"],
     tone: "quality",
     href: "https://github.com/vocongthanh-projects/playwright-framework",
   },
   {
     title: "Appium Framework",
     category: "Quality Engineering",
-    description: "A shared Java/Appium framework for Android and iOS with platform-aware locator sets, device-target matrices, lifecycle control, and redacted failure evidence.",
-    tags: ["Java", "Appium 3", "Android / iOS", "TestNG / Cucumber", "Device Matrix"],
+    description: "A shared Java/Appium 3 framework for Android and iOS with structured screen step tracing, platform-aware locator sets, device-target matrices, lifecycle control, and reusable CI security gates.",
+    tags: ["Java 17", "Appium 3", "Android / iOS", "TestNG / Cucumber", "Device Matrix"],
     tone: "quality",
     href: "https://github.com/vocongthanh-projects/appium-framework",
   },
@@ -118,7 +121,7 @@ export const practiceSignals = [
   { value: "API / IAM", title: "Authorization assurance", detail: "Applied API checks for authentication, RBAC and permission matrices, object/property/function access, cross-domain denial, and business-logic boundaries." },
   { value: "REPORT", title: "Evidence-led assessment", detail: "Authorized scope, reproducible steps, verified impact, root-cause analysis, practical remediation, and retesting." },
   { value: "GEO", title: "Geospatial quality", detail: "Automated validation for GPS, routes, map rendering, and large datasets." },
-  { value: "CI/CD", title: "Distributed test delivery", detail: "Lightweight source checks with product suites delegated to dedicated scheduled or triggered infrastructure." },
+  { value: "CI/CD", title: "DevSecOps gates & test delivery", detail: "Mandatory redacted Gitleaks MR diff scanning inherited via versioned CI templates, paired with path-scoped monorepo execution on dedicated runners." },
 ] as const;
 
 export const credentials = [

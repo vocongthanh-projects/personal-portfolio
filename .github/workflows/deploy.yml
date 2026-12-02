@@ -19,6 +19,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Run mandatory Gitleaks diff scan & source hygiene
+        run: |
+          python3 scripts/check_hygiene.py
+          docker run --rm -v "$PWD:/repo" -w /repo zricethezav/gitleaks:v8.24.0 \
+            git . --config=.gitleaks.toml --log-opts="-n 1 HEAD" --redact --no-banner --verbose
       - uses: actions/setup-node@v4
         with:
           node-version: 22

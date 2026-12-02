@@ -40,8 +40,10 @@ export const skills = [
   { name: "OWASP ZAP", category: "DAST cho Web/API", group: "security" },
   { name: "Nessus", category: "Đánh giá lỗ hổng", group: "security" },
   { name: "OpenVAS", category: "Quét lỗ hổng mã nguồn mở", group: "security" },
+  { name: "Gitleaks", category: "Quét rò rỉ Secret · Cổng chặn CI", group: "security" },
   { name: "GitLab CI/CD", category: "Tự động hóa pipeline", group: "delivery" },
   { name: "GitHub Actions", category: "Tự động hóa workflow", group: "delivery" },
+  { name: "MCP", category: "Điều phối QA & Triage bằng AI", group: "delivery" },
 ] as const;
 
 export const experience = [
@@ -49,15 +51,16 @@ export const experience = [
     company: "FPT Telecom - FLI",
     period: "Tháng 10/2026 — Hiện tại",
     role: "Kỹ sư Full-Stack QA",
-    summary: "Tự động hóa kiểm thử fullstack, xây dựng API/mock server tích hợp và quản trị chất lượng trên nền tảng gateway, AI chatbot, web và mobile.",
+    summary: "Tự động hóa kiểm thử fullstack, xây dựng nền tảng điều phối QA tích hợp AI (MCP), cổng bảo mật chống rò rỉ secret trên CI/CD và kiểm chứng liên thông trên gateway, AI chatbot, web và mobile.",
     contributions: [
-      "Xây dựng hệ thống kiểm thử API và mock server tích hợp cho cổng kết nối G-Connect (OAuth2, credential, peer/route, luồng inbound/outbound, ma trận RBAC, audit log và đối chiếu MongoDB) kết hợp bộ Playwright TypeScript UI lưu phiên theo vai trò.",
-      "Phát triển bộ kiểm thử API và đánh giá chất lượng RAG tự động cho nền tảng AI Chatbot: xác thực SSO/RBAC, luồng SSE streaming, trích dẫn nguồn, quy trình duyệt kho tri thức, giữ ngữ cảnh đa lượt và xử lý an toàn câu hỏi ngoài phạm vi.",
-      "Tổ chức kiến trúc kiểm thử API đa phân hệ bao phủ 6 portal nghiệp vụ và các hành trình tích hợp liên thông, kèm cơ chế đăng ký dữ liệu test và dọn dẹp tự động.",
-      "Xây dựng bộ kiểm thử mobile bằng Mobilewright (Playwright Mobile + TypeScript) và Appium/Cucumber BDD trên thiết bị thật Android/iOS với cơ chế quản lý màn hình an toàn và redacted view-tree.",
-      "Chuẩn hoá hàng rào kỹ thuật và pipeline CI/CD đa dự án (GitLab Package Registry, ESLint AST, cấu hình fail-fast, Git hooks Conventional Commits và thông báo Telegram đồng nhất)."
+      "Xây dựng hệ thống kiểm thử API, mock server tích hợp và bộ Playwright TypeScript UI cho cổng kết nối G-Connect (OAuth2, credential, peer/route, luồng inbound/outbound, ma trận RBAC, audit log, đối chiếu MongoDB và ánh xạ dữ liệu liên màn hình 1-1).",
+      "Phát triển bộ kiểm thử hợp nhất API, Web UI và đánh giá chất lượng RAG đa lĩnh vực cho nền tảng AI Chatbot: xác thực SSO/RBAC theo phạm vi, SSE streaming, trích dẫn nguồn, cấu hình duyệt kho tri thức, giữ ngữ cảnh đa lượt và xử lý an toàn câu hỏi ngoài phạm vi.",
+      "Thiết kế kiến trúc kiểm thử API đa phân hệ và luồng lai liên hệ thống bao phủ 7 portal nghiệp vụ, tích hợp cơ chế chờ nhất quán hữu hạn (bounded polling), ghi vết bước nghiệp vụ và dọn dẹp tài nguyên LIFO tự động.",
+      "Xây dựng MCP Server và Bug Triage Hub lưu vết bền vững kết nối Plane với báo cáo JUnit/Playwright, tự động gom cụm lỗi đã redact, ghi nhớ lỗi đã log và chuẩn hóa bộ kỹ năng sinh kiểm thử 6 chiều.",
+      "Triển khai kiến trúc bảo vệ secret 2 lớp chuẩn DevSecOps: kiểm tra sớm tùy chọn tại pre-commit kết hợp cổng chặn Gitleaks quét diff bắt buộc trên PR/CI (--redact, .gitleaks.toml baseline) và bộ kiểm tra tĩnh chống file tạm, chống hardcode cấu hình.",
+      "Tự động hóa phát hành thư viện theo Semantic Versioning lên GitLab NPM & Maven Package Registry qua Git tag, sinh dynamic child pipeline chỉ thực thi đúng thư mục portal/module thay đổi và đồng bộ cảnh báo Telegram."
     ],
-    tags: ["G-Connect API & Mock Server", "AI Chatbot & RAG QA", "Đa phân hệ & Mobilewright", "CI/CD & Guardrails"],
+    tags: ["G-Connect & Đánh giá RAG", "MCP & Bug Triage Hub", "Gitleaks Security Gate", "Dynamic Monorepo CI/CD"],
     current: true,
   },
   {
@@ -89,24 +92,24 @@ export const projects = [
   {
     title: "API Framework",
     category: "Quality Engineering",
-    description: "Nền tảng kiểm thử API Java với HTTP transport có thể thay thế, chính sách authentication/retry, JSON Schema contract, module kiểm chứng database và trace đã redacted.",
-    tags: ["Java 17", "REST Assured / JDK HTTP", "TestNG", "JSON Schema", "SQL / MongoDB"],
+    description: "Nền tảng kiểm thử API Java 17 với HTTP transport linh hoạt, ghi vết bước nghiệp vụ (Allure), bounded polling, JSON Schema contract, kiểm chứng SQL/MongoDB và cổng chặn Gitleaks CI tái sử dụng.",
+    tags: ["Java 17", "REST Assured / JDK HTTP", "TestNG · Allure", "JSON Schema", "SQL / MongoDB"],
     tone: "quality",
     href: "https://github.com/vocongthanh-projects/api-framework",
   },
   {
     title: "Playwright Framework",
     category: "Quality Engineering",
-    description: "Ba stack độc lập gồm Playwright Java Web, TypeScript Web và Mobilewright TypeScript cho browser và mobile automation tái sử dụng, logical locator, context độc lập và bằng chứng lỗi đã redacted.",
-    tags: ["Java", "TypeScript", "Playwright", "Mobilewright", "Android / iOS"],
+    description: "Ba gói độc lập gồm Playwright Java Web, TypeScript Web và Mobilewright TypeScript tích hợp step narrative, helper chuẩn bị dữ liệu API, bộ kiểm tra chuẩn code tĩnh và CI template quét secret theo version.",
+    tags: ["Java · TypeScript", "Playwright", "Mobilewright", "Android / iOS", "Standards Guard"],
     tone: "quality",
     href: "https://github.com/vocongthanh-projects/playwright-framework",
   },
   {
     title: "Appium Framework",
     category: "Quality Engineering",
-    description: "Framework Java/Appium dùng chung cho Android và iOS với locator theo nền tảng, ma trận thiết bị, kiểm soát vòng đời và bằng chứng lỗi đã redacted.",
-    tags: ["Java", "Appium 3", "Android / iOS", "TestNG / Cucumber", "Device Matrix"],
+    description: "Framework Java/Appium 3 dùng chung cho Android và iOS với ghi vết bước thao tác màn hình, locator theo nền tảng, ma trận thiết bị, kiểm soát vòng đời và cổng bảo mật CI kế thừa theo tag.",
+    tags: ["Java 17", "Appium 3", "Android / iOS", "TestNG / Cucumber", "Device Matrix"],
     tone: "quality",
     href: "https://github.com/vocongthanh-projects/appium-framework",
   },
@@ -118,7 +121,7 @@ export const practiceSignals = [
   { value: "API / IAM", title: "Kiểm chứng phân quyền", detail: "Kiểm thử API áp dụng cho authentication, RBAC và ma trận quyền, truy cập object/property/function, từ chối chéo phân hệ và ranh giới business logic." },
   { value: "REPORT", title: "Đánh giá dựa trên bằng chứng", detail: "Scope được ủy quyền, bước tái hiện, impact đã xác minh, phân tích nguyên nhân gốc, khuyến nghị khắc phục và retest." },
   { value: "GEO", title: "Chất lượng hệ thống địa không gian", detail: "Tự động kiểm chứng GPS, tuyến đường, hiển thị bản đồ và dữ liệu khối lượng lớn." },
-  { value: "CI/CD", title: "Phân phối test trên hạ tầng riêng", detail: "Kiểm tra source nhẹ; suite sản phẩm chạy trên hạ tầng riêng theo schedule hoặc trigger." },
+  { value: "CI/CD", title: "Cổng chặn DevSecOps & phân phối test", detail: "Quét Gitleaks diff bắt buộc có redact kế thừa theo tag version từ framework, kết hợp dynamic child pipeline chỉ thực thi đúng phân hệ thay đổi trên runner chuyên biệt." },
 ] as const;
 
 export const credentials = [

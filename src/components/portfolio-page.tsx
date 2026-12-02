@@ -20,7 +20,7 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
     email: `mailto:${profile.email}`,
     url: pageUrl,
     sameAs: [profile.linkedin, profile.github, profile.htb, profile.tryhackme],
-    knowsAbout: ["Full-Stack QA", "Quality engineering", "Automation framework architecture", "API testing", "Playwright Java and TypeScript", "Mobilewright Android and iOS", "Appium Android and iOS", "API security", "Authorization testing", "Web application security", "Network and infrastructure penetration testing", "Active Directory security assessment", "Linux and Windows privilege escalation", "Pivoting and lateral movement", "Authorized application security assessment", "Security findings and remediation retesting", "CI/CD test delivery", "Geospatial quality automation"],
+    knowsAbout: ["Full-Stack QA", "Quality engineering", "Automation framework architecture", "Model Context Protocol (MCP) QA automation", "RAG and AI Chatbot quality evaluation", "DevSecOps secret scanning with Gitleaks", "API testing", "Playwright Java and TypeScript", "Mobilewright Android and iOS", "Appium Android and iOS", "API security", "Authorization testing", "Web application security", "Network and infrastructure penetration testing", "Active Directory security assessment", "Linux and Windows privilege escalation", "Pivoting and lateral movement", "Authorized application security assessment", "Security findings and remediation retesting", "CI/CD test delivery", "Geospatial quality automation"],
   };
 
   return (

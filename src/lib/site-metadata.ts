@@ -20,7 +20,7 @@ export function createSiteMetadata(locale: "en" | "vi"): Metadata {
     applicationName: locale === "vi" ? "Portfolio Võ Công Thành" : "Vo Cong Thanh Portfolio",
     authors: [{ name: locale === "vi" ? "Võ Công Thành" : "Vo Cong Thanh" }],
     creator: locale === "vi" ? "Võ Công Thành" : "Vo Cong Thanh",
-    keywords: ["Full-Stack QA Engineer", "Quality Engineer", "Application Security", "API Security", "Playwright Java", "Playwright TypeScript", "Mobilewright", "Appium Android iOS", "API Testing", "RBAC Testing", "Web Security", "Mobile Security", "CI/CD"],
+    keywords: ["Full-Stack QA Engineer", "Quality Engineer", "Application Security", "DevSecOps", "Gitleaks Secret Scanning", "Model Context Protocol MCP", "RAG Evaluation", "API Security", "Playwright Java", "Playwright TypeScript", "Mobilewright", "Appium Android iOS", "API Testing", "RBAC Testing", "Web Security", "Mobile Security", "CI/CD"],
     alternates: {
       canonical,
       languages: { en: "/", vi: "/vi/", "x-default": "/" },
